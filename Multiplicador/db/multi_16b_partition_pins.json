@@ -1,0 +1,161 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "Produto[0]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[1]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[2]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[3]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[4]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[5]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[6]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[7]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[8]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[9]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[10]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[11]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[12]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[13]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[14]",
+					"strict" : false
+				},
+				{
+					"name" : "Produto[15]",
+					"strict" : false
+				},
+				{
+					"name" : "done",
+					"strict" : false
+				},
+				{
+					"name" : "zero_flag",
+					"strict" : false
+				},
+				{
+					"name" : "overflow_flag",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "rst",
+					"strict" : false
+				},
+				{
+					"name" : "inicio",
+					"strict" : false
+				},
+				{
+					"name" : "B[0]",
+					"strict" : false
+				},
+				{
+					"name" : "A[0]",
+					"strict" : false
+				},
+				{
+					"name" : "B[1]",
+					"strict" : false
+				},
+				{
+					"name" : "A[1]",
+					"strict" : false
+				},
+				{
+					"name" : "A[2]",
+					"strict" : false
+				},
+				{
+					"name" : "A[3]",
+					"strict" : false
+				},
+				{
+					"name" : "A[4]",
+					"strict" : false
+				},
+				{
+					"name" : "A[5]",
+					"strict" : false
+				},
+				{
+					"name" : "A[6]",
+					"strict" : false
+				},
+				{
+					"name" : "A[7]",
+					"strict" : false
+				},
+				{
+					"name" : "B[2]",
+					"strict" : false
+				},
+				{
+					"name" : "B[3]",
+					"strict" : false
+				},
+				{
+					"name" : "B[4]",
+					"strict" : false
+				},
+				{
+					"name" : "B[5]",
+					"strict" : false
+				},
+				{
+					"name" : "B[6]",
+					"strict" : false
+				},
+				{
+					"name" : "B[7]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

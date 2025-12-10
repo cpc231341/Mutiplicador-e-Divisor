@@ -1,0 +1,157 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "quociente[0]",
+					"strict" : false
+				},
+				{
+					"name" : "quociente[1]",
+					"strict" : false
+				},
+				{
+					"name" : "quociente[2]",
+					"strict" : false
+				},
+				{
+					"name" : "quociente[3]",
+					"strict" : false
+				},
+				{
+					"name" : "quociente[4]",
+					"strict" : false
+				},
+				{
+					"name" : "quociente[5]",
+					"strict" : false
+				},
+				{
+					"name" : "quociente[6]",
+					"strict" : false
+				},
+				{
+					"name" : "quociente[7]",
+					"strict" : false
+				},
+				{
+					"name" : "ready",
+					"strict" : false
+				},
+				{
+					"name" : "resto_out[0]",
+					"strict" : false
+				},
+				{
+					"name" : "resto_out[1]",
+					"strict" : false
+				},
+				{
+					"name" : "resto_out[2]",
+					"strict" : false
+				},
+				{
+					"name" : "resto_out[3]",
+					"strict" : false
+				},
+				{
+					"name" : "resto_out[4]",
+					"strict" : false
+				},
+				{
+					"name" : "resto_out[5]",
+					"strict" : false
+				},
+				{
+					"name" : "resto_out[6]",
+					"strict" : false
+				},
+				{
+					"name" : "resto_out[7]",
+					"strict" : false
+				},
+				{
+					"name" : "zero_div",
+					"strict" : false
+				},
+				{
+					"name" : "clock",
+					"strict" : false
+				},
+				{
+					"name" : "reset",
+					"strict" : false
+				},
+				{
+					"name" : "inicio",
+					"strict" : false
+				},
+				{
+					"name" : "B[0]",
+					"strict" : false
+				},
+				{
+					"name" : "B[1]",
+					"strict" : false
+				},
+				{
+					"name" : "B[2]",
+					"strict" : false
+				},
+				{
+					"name" : "B[3]",
+					"strict" : false
+				},
+				{
+					"name" : "B[4]",
+					"strict" : false
+				},
+				{
+					"name" : "B[5]",
+					"strict" : false
+				},
+				{
+					"name" : "B[6]",
+					"strict" : false
+				},
+				{
+					"name" : "B[7]",
+					"strict" : false
+				},
+				{
+					"name" : "A[7]",
+					"strict" : false
+				},
+				{
+					"name" : "A[0]",
+					"strict" : false
+				},
+				{
+					"name" : "A[1]",
+					"strict" : false
+				},
+				{
+					"name" : "A[2]",
+					"strict" : false
+				},
+				{
+					"name" : "A[3]",
+					"strict" : false
+				},
+				{
+					"name" : "A[4]",
+					"strict" : false
+				},
+				{
+					"name" : "A[5]",
+					"strict" : false
+				},
+				{
+					"name" : "A[6]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
